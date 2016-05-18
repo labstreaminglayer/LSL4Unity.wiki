@@ -1,8 +1,10 @@
 # Welcome to the LSL4Unity wiki!
 
-LabStreamingLayer is a data acquisition and synchronization framework for distributed systems with focus on reliability, near-realtime access and time-synchronization. Developed and maintained by Christian A. Kothe at Swartz Center for Computational Neuroscience, University of California San Diego, it's primarily used for scientific experiments in the domain of eeg-based neuroscience and brain-computer-interface research.
+[Labstreaminglayer](https://github.com/sccn/labstreaminglayer)is a data acquisition and synchronization framework for distributed systems with focus on reliability, near-realtime access and time-synchronization. Developed and maintained by Christian A. Kothe at Swartz Center for Computational Neuroscience, University of California San Diego, it's primarily used for scientific experiments in the domain of eeg-based neuroscience and brain-computer-interface research.
 
-For Details on LSL please see the [Google code page](https://code.google.com/p/labstreaminglayer/) or the excellent introduction on Youtube. [Youtube](https://www.youtube.com/watch?v=Y1at7yrcFW0)
+For Details on LSL please see the [Google code page (maybe deprecated)](https://code.google.com/p/labstreaminglayer/), the [GitHub repository](https://github.com/sccn/labstreaminglayer) or the excellent introduction on Youtube. [Youtube](https://www.youtube.com/watch?v=Y1at7yrcFW0)
+
+Due to requirements of Virtual Reality supported Neuroscience this repository provides a first implementation of LSL for the Unity3D Game Engine.
 
 # Getting Started
 
