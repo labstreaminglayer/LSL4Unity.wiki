@@ -4,6 +4,25 @@ LabStreamingLayer is a data acquisition and synchronization framework for distri
 
 For Details on LSL please see the [Google code page](https://code.google.com/p/labstreaminglayer/) or the excellent introduction on Youtube. [Youtube](https://www.youtube.com/watch?v=Y1at7yrcFW0)
 
-# Prerequisits
+# Getting Started
 
-To get the plugin running download the [liblsl wrapper for .net/C#](ftp://sccn.ucsd.edu/pub/software/LSL/SDK/liblsl-Csharp-1.10.2.zip) und unpack it to the Assets/LSL4Unity folder. 
+To use the Marker Stream just attach the [LSLMarkerStream script](https://github.com/xfleckx/LSL4Unity/blob/master/Scripts/LSLMarkerStream.cs) to a GameObject and use it from one of your scripts.
+
+```cs
+public class ElementWritingMarker: MonoBehaviour
+{
+    private LSLMarkerStream marker;
+
+    void Start()
+    {
+        renderer = GetComponent<MeshRenderer>();
+
+        marker = FindObjectOfType<LSLMarkerStream>();
+    }
+
+    public void OnCollisionEnter(Collision collision)
+    {
+        marker.Write("Collision on " + this.name); 
+    }
+}
+```
