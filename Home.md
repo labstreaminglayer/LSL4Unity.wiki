@@ -29,7 +29,7 @@ Assets/LSL4Unity/lib/liblsl32.dll
 
 ## Using a Marker Stream
 
-To use the Marker Stream just attach the [LSLMarkerStream script](https://github.com/xfleckx/LSL4Unity/blob/master/Scripts/LSLMarkerStream.cs) to a GameObject and use it from one of your scripts.
+To use the Marker Stream either drag the _LabStreamingLayer.prefab_ into your scene or attach the [LSLMarkerStream script](https://github.com/xfleckx/LSL4Unity/blob/master/Scripts/LSLMarkerStream.cs) to a GameObject and use it from one of your scripts.
 
 ```cs
 using Assets.LSL4Unity.Scripts; // reference the namespace to get access to all classes
