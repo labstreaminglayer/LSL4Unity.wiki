@@ -8,6 +8,22 @@ Due to requirements of Virtual Reality supported Neuroscience this repository pr
 
 # Getting Started
 
+## Using the Asset package
+
+Due to the early stage of development their is no asset package available on the asset store.
+Use this github repository instead by either downloading the latest master branch as a zip file or cloning the master branch into a directory with the Name _LSL4Unity_ directly under_ Assets/_
+
+So finally, in your project, it should look like:
+
+> Assets/LSL4Unity/
+> Assets/LSL4Unity/LSL.cs 
+> Assets/LSL4Unity/REAMDME.md
+> Assets/LSL4Unity/lib
+> Assets/LSL4Unity/lib/liblsl32.dll
+> ...
+
+## Using a Marker Stream
+
 To use the Marker Stream just attach the [LSLMarkerStream script](https://github.com/xfleckx/LSL4Unity/blob/master/Scripts/LSLMarkerStream.cs) to a GameObject and use it from one of your scripts.
 
 ```cs
