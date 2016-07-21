@@ -15,12 +15,12 @@ Use this github repository instead by either downloading the latest master branc
 
 So finally, in your project, it should look like:
 
-> Assets/LSL4Unity/
-> Assets/LSL4Unity/LSL.cs 
-> Assets/LSL4Unity/REAMDME.md
-> Assets/LSL4Unity/lib
-> Assets/LSL4Unity/lib/liblsl32.dll
-> ...
+Assets/LSL4Unity/
+Assets/LSL4Unity/LSL.cs 
+Assets/LSL4Unity/REAMDME.md
+Assets/LSL4Unity/lib
+Assets/LSL4Unity/lib/liblsl32.dll
+...
 
 ## Using a Marker Stream
 
