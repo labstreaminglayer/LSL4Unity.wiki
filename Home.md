@@ -11,6 +11,8 @@ Due to requirements of Virtual Reality supported Neuroscience this repository pr
 To use the Marker Stream just attach the [LSLMarkerStream script](https://github.com/xfleckx/LSL4Unity/blob/master/Scripts/LSLMarkerStream.cs) to a GameObject and use it from one of your scripts.
 
 ```cs
+using Assets.LSL4Unity.Scripts; // reference the namespace to get access to all classes
+
 public class ElementWritingMarker: MonoBehaviour
 {
     private LSLMarkerStream marker;
