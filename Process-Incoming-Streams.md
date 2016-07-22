@@ -2,6 +2,8 @@
 
 ## Map values to the transform component
 
+Use this example as a new Script and instantiate it. Don't forget to reference a transform component from a GameObject in your scene.
+
 ```cs
 using Assets.LSL4Unity.Scripts.AbstractInlets;
 using UnityEngine;
