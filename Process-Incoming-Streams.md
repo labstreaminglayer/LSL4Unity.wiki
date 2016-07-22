@@ -2,7 +2,7 @@
 
 ## Map values to the transform component
 
-`
+```cs
 using Assets.LSL4Unity.Scripts.AbstractInlets;
 using UnityEngine;
 
@@ -24,4 +24,4 @@ public class TransformMapping : AFloatInlet
         targetTransform.rotation = targetRotation;
     }
 }
-`
+```
