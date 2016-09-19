@@ -51,7 +51,7 @@ public class ElementWritingMarker: MonoBehaviour
     }
 }
 ```
-**Important** if you want to use the Marker Stream for recording data for later analysis in EEG/MoBI/BCILAB. Change the Property **StreamName** of your instantiated LSLMarkerStream component to _Markers_ - all Toolboxes expects that.
+**Important** if you want to use the Marker Stream for recording data for later analysis in EEG/MoBI/BCILAB. Change the Property **StreamName** of your instantiated LSLMarkerStream component to _markers_ - all Toolboxes expects that.
 
 ## Quickstart Recieving data eg. floats
 
