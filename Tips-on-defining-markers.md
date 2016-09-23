@@ -33,7 +33,7 @@ which results in:
 
     {1x2 cell}    {1x2 cell}    {1x2 cell}
 
-The interesting things are the tokens!
+The interesting things are the tokens! These could be used to define our struct through using them as name - value pairs defining the structs fields!
 
 ```matlab
 >> x.(tokens{1}{1}) = tokens{1}{2}
