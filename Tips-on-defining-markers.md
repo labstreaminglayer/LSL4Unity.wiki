@@ -27,4 +27,4 @@ ts = "bla(blub) fizz(buzz) foo(bar)"
 tp = "\s*(?P<prop>(?P<name>\w+)\((?P<val>\w+)\))+\s*
 m = re.findall(tp, ts) 
 ```
->  [('bla(blub)', 'bla', 'blub'), ('fizz(buzz)', 'fizz', 'buzz'), ('foo(bar)', 'foo', 'bar')]
+> m = [('bla(blub)', 'bla', 'blub'), ('fizz(buzz)', 'fizz', 'buzz'), ('foo(bar)', 'foo', 'bar')]
