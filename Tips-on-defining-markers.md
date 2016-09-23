@@ -38,7 +38,7 @@ The interesting things are the tokens!
 ```matlab
 >> x.(tokens{1}{1}) = tokens{1}{2}
 
-x = 
+x =
 
     bla: 'blub'
 ```
