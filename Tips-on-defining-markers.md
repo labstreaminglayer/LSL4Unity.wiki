@@ -38,8 +38,7 @@ The interesting things are the tokens! These could be used to define our struct 
 ```matlab
 >> x.(tokens{1}{1}) = tokens{1}{2}
 
-x =
-
+ x =
     bla: 'blub'
 ```
 
