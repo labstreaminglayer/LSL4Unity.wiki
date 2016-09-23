@@ -2,7 +2,7 @@ Propaply your using a dynamic language like matlab, python or julia to analyze y
 
 For instance, matlab supports so called dynamic expressions.
 ```matlab
-t.('bla') = 'blub'
+>> t.('bla') = 'blub'
 ```
 Which results in:
 
@@ -19,6 +19,29 @@ With this knowledge in mind. We could imaging the following pattern for a marker
 Which could easily be parsed through a regular expression:
 > ((\w+)\((\w+)\))
 
+```matlab
+>> [ match tokens ] = regexp(ts,tp,'match', 'tokens')
+```
+which results in:
+
+    match = 
+
+    'bla(blub) '    'fizz(buzz) '    'foo(bar)'
+
+
+    tokens = 
+
+    {1x2 cell}    {1x2 cell}    {1x2 cell}
+
+The interesting things are the tokens!
+
+```matlab
+>> x.(tokens{1}{1}) = tokens{1}{2}
+
+x = 
+
+    bla: 'blub'
+```
 
 # Python 
 
