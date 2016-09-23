@@ -43,12 +43,12 @@ x =
     bla: 'blub'
 ```
 
-Unfortunately the approach through:
+Unfortunately, the approach:
 
 ```matlab
 cellfun(@(n,v) setfield(x, n, v), tokens)
 ```
-won't work due to restrictions of the anonymous function which is not allowed to relie on a state (x). So use we might use a loop:
+**won't work** due to restrictions of the anonymous function which is not allowed to relie on a state (x). So use we might use a loop:
 ```matlab 
 x = struct();
 for i = 1 : numel(tokens)
