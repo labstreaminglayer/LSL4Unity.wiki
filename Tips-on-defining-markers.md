@@ -61,7 +61,7 @@ so we could get a struct containing all fields with their values for each marker
 Sure - we might need to convert the values to specific types (eg. double). But that's another story.
 
 # Python 
-Same thing different syntax - suprisingly a bit more complex. The reason is that Python did not support nameless structs like matlab. 
+Same thing different syntax - suprisingly a bit more complex. The reason is that Python did not support nameless structs like matlab. We could help us with _namedtuples_.
 
 ```python
 import re
