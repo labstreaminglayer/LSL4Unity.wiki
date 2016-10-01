@@ -9,7 +9,7 @@ In the case, you intend to stream the application/game state as an LSL stream. Y
 
 ## Grouping Markers with one timestamp
 
-`double thisMoment = liblsl.local_Clock();` provides a time stamp from a high precision clock. Use this to write multiple marker within the same moment in your code.
+`double thisMoment = liblsl.local_Clock();` provides a time stamp from a high precision clock. Use this to write multiple marker within the same moment in your code. [LSLTimeSync.cs](https://github.com/xfleckx/LSL4Unity/blob/master/Scripts/LSLTimeSync.cs) is an predefined component you could use for this requirement. Make sure, that this Script get executed before all other scripts. See the [Script Execution Order documentation](https://docs.unity3d.com/Manual/class-ScriptExecution.html) 
 
 ## Postpone marker to the end of a frame
 
