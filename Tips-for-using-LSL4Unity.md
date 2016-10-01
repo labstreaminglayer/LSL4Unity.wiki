@@ -1,11 +1,13 @@
 ## Dealing with targetFrameRate
 
-In the case, you intend to stream the application/game state as an LSL stream. You got several options to sample the game state. Be aware that in any case the sampling rate might not be stable and could have a significant jitter caused by heavy game logic 
+In the case, you intend to stream the application/game state as an LSL stream. You got several options to sample the game state. Be aware that in any case the sampling rate might not be stable and could have a significant jitter caused by heavy game logic processed in on frame. To avoid that, split up heavy operations into smaller junks using coroutines.
 
 ### Sample on Update or LateUpdate
+Generally it makes sense to sample a unity entity like a transform or an animation at **LateUpdate** instead of Update. 
+Doing so, it's more likely that you get all updates on the entity during the frame. This includes coroutines (except WaitForEndOfFrame) as well!
 
 ### Sample on FixedUpdate
-
+If you want to sample user input on a higher sampling frequence than the Update rate, use the FixedUpdate method of your Inlet implementation.
 
 ## Grouping Markers with one timestamp
 
