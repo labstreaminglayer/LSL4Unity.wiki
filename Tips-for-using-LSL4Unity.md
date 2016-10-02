@@ -11,7 +11,7 @@ If you want to sample user input on a higher sampling frequence than the Update 
 
 ## Grouping Markers with one timestamp
 
-`double thisMoment = liblsl.local_Clock();` provides a time stamp from a high precision clock. Use this to write multiple marker within the same moment in your code. [LSLTimeSync.cs](https://github.com/xfleckx/LSL4Unity/blob/master/Scripts/LSLTimeSync.cs) is an predefined component you could use for this requirement. Make sure, that this Script get executed before all other scripts. See the [Script Execution Order documentation](https://docs.unity3d.com/Manual/class-ScriptExecution.html) 
+`double thisMoment = liblsl.local_Clock();` provides a time stamp from a high precision clock. Use this to write multiple marker within the same moment in your code. [LSLTimeSync.cs](https://github.com/xfleckx/LSL4Unity/blob/master/Scripts/LSLTimeSync.cs) is an predefined component you could use for this requirement. Make sure, that this Script get executed before all other scripts. See the [Script Execution Order documentation](https://docs.unity3d.com/Manual/class-ScriptExecution.html). The *ScriptOrder* Attribut took care on this! 
 
 ## Postpone marker to the end of a frame
 
