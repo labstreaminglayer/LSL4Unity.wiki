@@ -20,15 +20,14 @@ An example snippit from the [LSLMarkerStream script.](https://github.com/xfleckx
 ```cs
     public void WriteBeforeFrameIsDisplayed(string marker)
     {
-        pendingMarker = marker;
-        StartCoroutine(WriteMarkerAfterImageIsRendered());
+        StartCoroutine(WriteMarkerAfterImageIsRendered(marker));
     }
 
-    IEnumerator WriteMarkerAfterImageIsRendered()
+    IEnumerator WriteMarkerAfterImageIsRendered(string marker)
     {
         yield return new WaitForEndOfFrame();
 
-        Write(pendingMarker);
+        Write(marker);
 
         yield return null;
     }
