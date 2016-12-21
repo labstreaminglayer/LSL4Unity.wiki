@@ -1,7 +1,32 @@
 # Process Values from Stream Inlets
 
-## Map values to the transform component
+1. Add Resolver component to a GameObject in your Scene
+2. Create a new Script and inherit from a basic implementation of a sample type your expected stream provides
 
+```cs
+using UnityEngine; 
+using Assets.LSL4Unity.Scripts.AbstractInlets;
+
+public class DemoInletForFloatSamples : InletFloatSamples
+{ ... }
+```
+
+3. Override the following methods:
+ ```cs
+public class DemoInletForFloatSamples : InletFloatSamples
+{ 
+    protected override void Process(float[] newSample, double timeStamp)
+    {...}
+    protected override void OnStreamAvailable()
+    {...}
+}
+```
+**Process** should contain your logic for processing your sample in the current state of your game.
+
+**OnStreamAvailable** serves as a initialization for the moment the stream comes available.
+Within this method you should decide how the **pullsample()** sample method got called. The pullSample() method is already implemented in the base class!
+
+## For one stream (older implementation - deprecated)
 Use this example as a new Script and instantiate it. Don't forget to reference a transform component from a GameObject in your scene.
 
 ```cs
