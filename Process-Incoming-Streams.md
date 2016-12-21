@@ -1,5 +1,7 @@
 # Process Values from Stream Inlets
 
+First see the new example scene! -> Demo_IncomingStreams.unity
+
 - Add Resolver component to a GameObject in your Scene
 - Create a new Script and inherit from a basic implementation of a sample type your expected stream provides
 
