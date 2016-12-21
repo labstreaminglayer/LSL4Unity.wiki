@@ -28,7 +28,7 @@ public class DemoInletForFloatSamples : InletFloatSamples
 **OnStreamAvailable** serves as a initialization for the moment the stream comes available.
 Within this method you should decide how the **pullsample()** sample method got called. The pullSample() method is already implemented in the base class!
 
-- Reference the **AStreamIsFound** method of your script which is also **already implemented** in the base class to the Resolvers **On Stream Found - Event**
+- Reference the **AStreamIsFound** method as a _Dynamic Method_ of your script which is also **already implemented** in the base class to the Resolvers **On Stream Found - Event**. See more details on Unity [here](https://docs.unity3d.com/Manual/UnityEvents.html) and see the [tutorial video](https://unity3d.com/learn/tutorials/topics/scripting/events).
 
 
 ## For one stream (older implementation - deprecated)
