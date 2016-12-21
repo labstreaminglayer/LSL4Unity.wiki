@@ -12,6 +12,7 @@ public class DemoInletForFloatSamples : InletFloatSamples
 ```
 
 3. Override the following methods:
+
  ```cs
 public class DemoInletForFloatSamples : InletFloatSamples
 { 
@@ -21,6 +22,7 @@ public class DemoInletForFloatSamples : InletFloatSamples
     {...}
 }
 ```
+
 **Process** should contain your logic for processing your sample in the current state of your game.
 
 **OnStreamAvailable** serves as a initialization for the moment the stream comes available.
