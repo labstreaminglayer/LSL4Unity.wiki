@@ -28,6 +28,9 @@ public class DemoInletForFloatSamples : InletFloatSamples
 **OnStreamAvailable** serves as a initialization for the moment the stream comes available.
 Within this method you should decide how the **pullsample()** sample method got called. The pullSample() method is already implemented in the base class!
 
+4. Reference the **AStreamIsFound** method of your script which is also **already implemented** in the base class to the Resolvers **On Stream Found - Event**
+
+
 ## For one stream (older implementation - deprecated)
 Use this example as a new Script and instantiate it. Don't forget to reference a transform component from a GameObject in your scene.
 
