@@ -32,6 +32,7 @@ Within this method you should decide how the **pullsample()** sample method got 
 
 - Reference the **AStreamIsFound** method as a _Dynamic Method_ of your script which is also **already implemented** in the base class to the Resolvers **On Stream Found - Event**. See more details on Unity [here](https://docs.unity3d.com/Manual/UnityEvents.html) and see the [tutorial video](https://unity3d.com/learn/tutorials/topics/scripting/events).
 
+ ![Inspector view](img/lsl4unityResolverReference.PNG)
 
 ## For one stream (older implementation - deprecated)
 Use this example as a new Script and instantiate it. Don't forget to reference a transform component from a GameObject in your scene.
