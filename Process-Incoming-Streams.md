@@ -1,7 +1,7 @@
 # Process Values from Stream Inlets
 
-1. Add Resolver component to a GameObject in your Scene
-2. Create a new Script and inherit from a basic implementation of a sample type your expected stream provides
+- Add Resolver component to a GameObject in your Scene
+- Create a new Script and inherit from a basic implementation of a sample type your expected stream provides
 
 ```cs
 using UnityEngine; 
@@ -11,7 +11,7 @@ public class DemoInletForFloatSamples : InletFloatSamples
 { ... }
 ```
 
-3. Override the following methods:
+- Override the following methods:
 
  ```cs
 public class DemoInletForFloatSamples : InletFloatSamples
@@ -28,7 +28,7 @@ public class DemoInletForFloatSamples : InletFloatSamples
 **OnStreamAvailable** serves as a initialization for the moment the stream comes available.
 Within this method you should decide how the **pullsample()** sample method got called. The pullSample() method is already implemented in the base class!
 
-4. Reference the **AStreamIsFound** method of your script which is also **already implemented** in the base class to the Resolvers **On Stream Found - Event**
+- Reference the **AStreamIsFound** method of your script which is also **already implemented** in the base class to the Resolvers **On Stream Found - Event**
 
 
 ## For one stream (older implementation - deprecated)
