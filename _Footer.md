@@ -1,3 +1,3 @@
 Big Thx to all Contributors:
 
-Hani Awni, Naoto HIÉDA
+Hani Awni, Naoto HIÉDA, Chadwick Boulay
